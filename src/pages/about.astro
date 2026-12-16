@@ -13,17 +13,18 @@ const photos = readFileSync(join(process.cwd(), 'content/about/about.md'), 'utf8
 	.map((m) => ({ src: workImage(`about/${m[1]}`), caption: m[2] ?? '' }));
 ---
 
-<Base title="About" description="Kai Zhang — computational and industrial designer. RISD ID, Harvard GSD. Based in Seattle.">
+<Base title="About" description="Kai Zhang — interaction and computational designer. RISD ID, Harvard GSD. Based in Seattle.">
 	<section class="about">
 		<div class:list={['text', { pinned: photos.length > 1 }]}>
 			<h1>
-				I'm Kai Zhang, a computational and industrial designer. Born and raised in Shenzhen, now
+				I'm Kai Zhang, an interaction and computational designer. Born and raised in Shenzhen, now
 				based in Seattle.
 			</h1>
 			<div class="body">
 				<p>
-					Professionally I've worked across computational design, 3D printing, and ODM/OEM product
-					development, taking ideas from generative models to production lines.
+					I design and prototype interactions across hardware and software: physical interfaces,
+					input devices, and the design tools other people work in. My background is in
+					computational design and 3D-printed products.
 				</p>
 				<p>
 					I studied industrial design at the Rhode Island School of Design and graduated from the

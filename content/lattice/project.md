@@ -1,9 +1,9 @@
 ---
 title: Lattice++                   # 标题
 year: 2025                         # 年份（页面上的编号就是它）
-summary: Conformal lattice generator for Grasshopper # 一句话类型，首页 tile 和列表里显示
+summary: Conformal lattice design tool for Grasshopper # 一句话类型，首页 tile 和列表里显示
 group: selected                    # selected 或 archive
-position: 2                        # 在所属组里排第几
+position: 5                        # 在所属组里排第几
 discipline: CD                     # 旧分类，现在不显示，可忽略
 cover: lattice_cover.jpg           # 首页封面（32:25 裁切）
 hover: lattice_hover.jpg           # 鼠标悬停时换成的图或循环视频

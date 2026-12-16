@@ -1,10 +1,35 @@
 [
  {
+  "slug": "large-language-objects",
+  "title": "Large Language Objects",
+  "year": 2023,
+  "discipline": "IX",
+  "summary": "Physical interfaces for large language models",
+  "context": "MIT HAN Lab",
+  "legacyUrl": "https://kaizhang.io/large-language-objects"
+ },
+ {
+  "slug": "os-11",
+  "title": "Operating System 1.1",
+  "year": 2024,
+  "discipline": "IX",
+  "summary": "Building-scale input device and lighting network",
+  "legacyUrl": "https://kaizhang.io/os-11"
+ },
+ {
+  "slug": "seesaw",
+  "title": "See/Saw",
+  "year": 2023,
+  "discipline": "IX",
+  "summary": "Shared controller and 1D game for two players",
+  "legacyUrl": "https://kaizhang.io/seesaw"
+ },
+ {
   "slug": "eyelash",
   "title": "3D Printed Eyelash",
   "year": 2024,
   "discipline": "ID",
-  "summary": "3D printed lash product",
+  "summary": "Design tools and process R&D for 3D-printed lashes",
   "context": "OPT Industries",
   "legacyUrl": "https://kaizhang.io/at-opt-industries"
  },
@@ -13,42 +38,33 @@
   "title": "Lattice++",
   "year": 2025,
   "discipline": "CD",
-  "summary": "Conformal lattice generator for Grasshopper",
+  "summary": "Conformal lattice design tool for Grasshopper",
   "legacyUrl": ""
  },
  {
-  "slug": "os-11",
-  "title": "Operating System 1.1",
-  "year": 2024,
+  "slug": "telewind",
+  "title": "TeleWind",
+  "year": 2021,
   "discipline": "IX",
-  "summary": "Interactive installation",
-  "legacyUrl": "https://kaizhang.io/os-11"
+  "summary": "Responsive telepresence furniture",
+  "legacyUrl": "https://kaizhang.io/wind"
  },
  {
-  "slug": "large-language-objects",
-  "title": "Large Language Objects",
-  "year": 2023,
-  "discipline": "IX",
-  "summary": "Physical interface design for LLMs",
-  "context": "MIT HAN Lab",
-  "legacyUrl": "https://kaizhang.io/large-language-objects"
+  "slug": "mind-bridge",
+  "title": "Mind Bridge",
+  "year": 2021,
+  "discipline": "ID",
+  "summary": "Wearable interface connecting two people",
+  "legacyUrl": "https://kaizhang.io/mind-bridge"
  },
  {
   "slug": "inflatable-patterner",
   "title": "Inflatable Patterner",
   "year": 2023,
   "discipline": "CD",
-  "summary": "Grasshopper C# development",
+  "summary": "Patterning tool for inflatable structures",
   "context": "Pneuhaus",
   "legacyUrl": "https://kaizhang.io/inflatable-generator"
- },
- {
-  "slug": "imago",
-  "title": "Project Imago",
-  "year": 2023,
-  "discipline": "CD",
-  "summary": "Contemporary generative jewelry",
-  "legacyUrl": "https://kaizhang.io/pupas"
  },
  {
   "slug": "hyperslice",
@@ -59,12 +75,12 @@
   "legacyUrl": "https://kaizhang.io/hyperslice"
  },
  {
-  "slug": "seesaw",
-  "title": "See/Saw",
-  "year": 2023,
+  "slug": "yottabyte",
+  "title": "Yottabyte",
+  "year": 2022,
   "discipline": "IX",
-  "summary": "1D balancing game and controller",
-  "legacyUrl": "https://kaizhang.io/seesaw"
+  "summary": "Interactive piece visualizing data consumption",
+  "legacyUrl": "https://kaizhang.io/yotabyte"
  },
  {
   "slug": "prismo",
@@ -75,28 +91,12 @@
   "legacyUrl": "https://kaizhang.io/prismo"
  },
  {
-  "slug": "yottabyte",
-  "title": "Yottabyte",
-  "year": 2022,
-  "discipline": "IX",
-  "summary": "Interactive art on data consumption",
-  "legacyUrl": "https://kaizhang.io/yotabyte"
- },
- {
-  "slug": "mind-bridge",
-  "title": "Mind Bridge",
-  "year": 2021,
-  "discipline": "ID",
-  "summary": "Wearable dataport",
-  "legacyUrl": "https://kaizhang.io/mind-bridge"
- },
- {
-  "slug": "telewind",
-  "title": "TeleWind",
-  "year": 2021,
-  "discipline": "IX",
-  "summary": "Responsive telepresence furniture",
-  "legacyUrl": "https://kaizhang.io/wind"
+  "slug": "imago",
+  "title": "Project Imago",
+  "year": 2023,
+  "discipline": "CD",
+  "summary": "Contemporary generative jewelry",
+  "legacyUrl": "https://kaizhang.io/pupas"
  },
  {
   "slug": "sound-x",
